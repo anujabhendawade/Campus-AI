@@ -1,0 +1,5 @@
+.env
+.venv/
+__pycache__/
+.streamlit/secrets.toml
+chat_history.json
